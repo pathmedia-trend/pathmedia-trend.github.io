@@ -1,0 +1,1 @@
+# pathmedia-trend.github.io
